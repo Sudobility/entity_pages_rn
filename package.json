@@ -1,6 +1,6 @@
 {
   "name": "@sudobility/entity_pages_rn",
-  "version": "0.0.98",
+  "version": "0.0.99",
   "main": "dist/index.js",
   "module": "dist/index.js",
   "react-native": "src/index.ts",
@@ -29,7 +29,7 @@
     "@tanstack/react-query": ">=5",
     "@sudobility/building_blocks_rn": "^0.0.135",
     "@sudobility/design": "^1.1.72",
-    "@sudobility/entity_client": "^0.0.64",
+    "@sudobility/entity_client": "^0.0.65",
     "@sudobility/types": "^1.11.3",
     "firebase": "^11.0.0 || ^12.0.0",
     "react-native-svg": ">=13.0.0",
